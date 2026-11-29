@@ -4,7 +4,7 @@
   --line: #1c2433;
   --text: #ececec;
   --muted: #9aa3b2;
-  --green: #3ee84c;
+  --green: #45e945;
   --max: 920px;
 }
 
@@ -57,14 +57,14 @@ header.site .wrap {
   padding-block: 12px;
 }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.02em; }
-.brand img { height: 26px; width: auto; display: block; }
+.brand img { height: 30px; width: auto; display: block; }
 nav { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.92rem; color: var(--muted); }
 nav a { padding: 4px 0; border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
 nav a:hover, nav a:focus-visible { color: var(--text); border-color: var(--green); outline: none; }
 
 /* ---------- hero ---------- */
 .hero { padding: clamp(56px, 12vw, 120px) 0 clamp(40px, 8vw, 80px); text-align: center; }
-.hero .logo { width: min(340px, 70%); height: auto; margin: 0 auto 28px; display: block; filter: drop-shadow(0 0 22px rgba(62, 232, 76, 0.18)); }
+.hero .logo { width: min(460px, 82%); height: auto; margin: 0 auto 24px; display: block; filter: drop-shadow(0 0 22px rgba(69, 233, 69, 0.18)); }
 .hero h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.4rem); letter-spacing: -0.02em; line-height: 1.1; }
 .hero .tag { margin: 14px 0 0; font-size: clamp(1.05rem, 2.6vw, 1.35rem); color: var(--green); font-weight: 600; }
 .hero .sub { margin: 14px auto 0; max-width: 560px; color: var(--muted); }
@@ -78,7 +78,7 @@ nav a:hover, nav a:focus-visible { color: var(--text); border-color: var(--green
   background: var(--panel);
   transition: transform .15s, border-color .15s, box-shadow .15s;
 }
-.btn:hover, .btn:focus-visible { transform: translateY(-2px); border-color: var(--green); box-shadow: 0 6px 24px rgba(62, 232, 76, 0.12); outline: none; }
+.btn:hover, .btn:focus-visible { transform: translateY(-2px); border-color: var(--green); box-shadow: 0 6px 24px rgba(69, 233, 69, 0.12); outline: none; }
 .btn.primary { background: var(--green); color: #04110a; border-color: var(--green); }
 
 /* ---------- sections ---------- */
