@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 150" role="img" aria-label="VNT">
+  <defs>
+    <clipPath id="letters"><rect x="0" y="12" width="330" height="106"/></clipPath>
+  </defs>
+  <g clip-path="url(#letters)" fill="none" stroke="#ececec" stroke-width="20" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+    <path d="M12 0 V74 L46 108 H78 V0"/>
+    <path d="M78 0 V12 L170 108 V0"/>
+    <path d="M204 22 H318 M261 12 V130"/>
+  </g>
+  <polygon points="52,126 112,126 100,142 40,142" fill="#19ff7a"/>
+</svg>
