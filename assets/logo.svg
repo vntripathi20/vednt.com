@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 150" role="img" aria-label="VNT">
-  <defs>
-    <clipPath id="letters"><rect x="0" y="12" width="330" height="106"/></clipPath>
-  </defs>
-  <g clip-path="url(#letters)" fill="none" stroke="#ececec" stroke-width="20" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
-    <path d="M12 0 V74 L46 108 H78 V0"/>
-    <path d="M78 0 V12 L170 108 V0"/>
-    <path d="M204 22 H318 M261 12 V130"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 640 1705 665" role="img" aria-label="VNT">
+  <g fill="#e8e8e8">
+    <!-- V -->
+    <path d="M107 651 H217 V945 L380 1085 L545 945 V651 H654 V970 Q654 997 634 1013 L448 1172 Q380 1215 312 1172 L126 1013 Q107 997 107 970 Z"/>
+    <!-- N -->
+    <path d="M675 1195 V705 Q675 651 730 651 Q757 651 777 671 L1112 1010 V651 H1220 V1140 Q1220 1195 1170 1195 Q1146 1195 1128 1177 L783 835 V1195 Z"/>
+    <!-- T -->
+    <path d="M1242 651 H1788 V760 H1569 V1195 H1460 V760 H1242 Z"/>
   </g>
-  <polygon points="52,126 112,126 100,142 40,142" fill="#19ff7a"/>
+  <!-- green flag -->
+  <path d="M607 1088 H963 V1280 L648 1294 L722 1185 L607 1110 Z" fill="#3ee84c"/>
 </svg>
